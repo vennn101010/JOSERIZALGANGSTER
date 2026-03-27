@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+}
+.brand-logo{
+    width: 2rem;
+    
+}
+.navbar{
+    background: black;
+    padding: 20px 5%;
+    color: #ffffff;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.brand-title{
+   font-weight: bold;
+   font-size: 25px;
+   
+}
+.nav-links{
+    display: flex;
+    gap: 25px;
+    
+}
+.nav-links a{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease-in;
+}
+.nav-links a:hover{
+    color: burlywood;
+}
+.hero{
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../img/JOSE\ RIZAL\ PHOTO.jpg');
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+}
+.hero-content h1{
+       font-size: 4rem;
+       color: whitesmoke;
+       margin-bottom: 2rem;
+      
+
+}
+.hero-content p{
+    color: rgb(255, 255, 255);
+
+    margin-bottom: 25px;
+}
+.hero-btn{
+    padding: 10px 15px;
+    background-color: black;
+    color: white;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all  0.4s ease-in-out;
+    box-shadow: 0 1px 7px black;
+    display:inline-flex;
+    margin:auto;
+
+} 
+.hero-btn:hover{
+    background-color: burlywood;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(255,215,0,0.6);
+}
+
+/*column*/
+.info-columns{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 25px;
+    padding: 10px 10%;
+}
+.column{
+    border: 1px solid black;
+    padding: 25px;
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+.column:hover{
+    transform: scale(1.05);
+}
+
+
+/*section title */
+.section-title {
+    font-size: 2.2rem;
+    text-align: center;
+    color: #1a1a2e;
+    padding-bottom: 12px;
+    border-bottom: 2px solid black;
+}
+
+
+
+/*timeline*/
+.timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    border: 1px solid white;
+    padding: 25px;
+    box-shadow: whitesmoke;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 25px;
+    padding: 60px 5%;
+}
+.timeline-item {
+    
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    position: relative;
+    width: 700px;
+
+}
+
+.btn{
+    padding: 20px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 30px;
+    transition: all  0.3s ease-in-out;
+    box-shadow: 0 2px 7px black;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.Footer{
+    background: black;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 5%;
+}
+
